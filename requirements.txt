@@ -1,0 +1,5 @@
+# No external dependencies required for the workshop exercise.
+# instrument_reader.py uses only the Python standard library.
+#
+# If you want to run the doctests:
+#   python -m doctest instrument_reader.py -v
